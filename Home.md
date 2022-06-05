@@ -1,4 +1,4 @@
 # Documentation for ldapinator
 
-* [User documentation]
-* [Developer documentation]
+* [User documentation](User-guide)
+* [Developer documentation](Dev-guide)
