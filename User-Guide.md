@@ -18,7 +18,11 @@ Click on the house icon to expand the directory. You can also click folders (org
 
 ![Expanded Directory Tree](https://github.com/DavesCodeMusings/ldapinator/blob/main/docs/images/LDAPinator_Expanded_Tree.jpg)
 
-_LDAP directory tree showing Group OU_
+_LDAP directory tree showing the Groups OU expanded_
+
+Any time you click on something in the directory tree on the left side, additional detail is shown to the right. For container objects like the Groups OU, the detail is sparse. But, clicking on a leaf object reveals additional attributes.
+
+For example, clicking on one of the groups under the Groups OU will reveal the group description, its numeric group ID, and a list of members. Clicking on a user reveals attributes associated with the posixUser LDAP class.
 
 ### Troubleshooting
 If you're not seeing your directory, check the config.ini for _baseDN_ under the section heading of _structure_. It should look like this:
