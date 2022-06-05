@@ -12,6 +12,8 @@ When you first visit the ldapinator web interface, you'll see a house icon at th
 
 ![Initial View](https://github.com/DavesCodeMusings/ldapinator/blob/main/docs/images/LDAPinator_Initial_View.jpg)
 
+_An LDAP directory structured around a DNS domain of .home_
+
 Click on the house icon to expand the directory.
 
 ### Troubleshooting
