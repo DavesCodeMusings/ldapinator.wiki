@@ -1,4 +1,4 @@
-# Using and enjoying ldapinator with your small, home network
+# Using and enjoying ldapinator on your small, home network
 
 ## Connecting to ldapinator
 ldapinator listens on port 3268 by default for unencrypted (http) access to the web interface. 3269 is the encrypted (https) port.
