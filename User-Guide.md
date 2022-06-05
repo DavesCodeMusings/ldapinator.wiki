@@ -45,3 +45,7 @@ readWritePassword = P@ssw0rd
 If the directory does not expand, open the developer tools for your browser. The console log may offer error messages.
 
 ## Changing User and Group Attributes
+When you click on a posixAccount leaf object, attributes of the user account will appear on the right side.
+
+![User Dialog](https://github.com/DavesCodeMusings/ldapinator/blob/main/docs/images/LDAPinator_User_Dialog.jpg)
+
