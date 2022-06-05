@@ -64,3 +64,15 @@ authorizedPassword = redacted
 > Currently, there is no way for the web client to send the authorizedUser and authorizedPassword needed to make changes with `allowAnonymousMondify = no`. This will be addressed in a future release. For now only a setting of `allowAnonymousMondify = no` will work.
 
 ## Changing User Passwords
+In the bottom right corner of the user attribute form, there is a key icon labeled _Reset Password_. Clicking it will reveal a password change dialog. Enter the new password in the two fields presented. Click the check mark to confirm the change or click the X to clear the fields and close the password dialog without making changes.
+
+![Password Change Dialog](https://github.com/DavesCodeMusings/ldapinator/blob/main/docs/images/LDAPinator_Password_Dialog.jpg)
+
+### Troubleshooting Password Changes
+Two config.ini file parameters under the _api_ section can affect password changes. The most obvious is `allowUserPasswordChange = yes`, but attribute modifications must be allowed as well with `allowAnonymousModify = yes`.
+
+```
+[api]
+allowAnonymousModify = yes     ; yes or no
+allowUserPasswordChange = yes  ; yes or no
+```
