@@ -10,6 +10,8 @@ Simple point your web browser to http://<your.host.name>:3268 or http://<your.ho
 ## Navigating the directory
 When you first visit the ldapinator web interface, you'll see a house icon at the top left, along with the top-level distinguished name of your directory tree near the center.
 
+![Initial View](https://github.com/DavesCodeMusings/ldapinator/blob/main/docs/images/LDAPinator_Initial_View.jpg)
+
 Click on the house icon to expand the directory.
 
 ### Troubleshooting
