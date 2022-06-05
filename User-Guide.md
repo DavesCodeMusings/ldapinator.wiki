@@ -14,7 +14,11 @@ When you first visit the ldapinator web interface, you'll see a house icon at th
 
 _An LDAP directory structured around a DNS domain of .home_
 
-Click on the house icon to expand the directory.
+Click on the house icon to expand the directory. You can also click folders (organizational units) to expand them.
+
+![Expanded Directory Tree](https://github.com/DavesCodeMusings/ldapinator/blob/main/docs/images/LDAPinator_Expanded_Tree.jpg)
+
+_LDAP directory tree showing Group OU_
 
 ### Troubleshooting
 If you're not seeing your directory, check the config.ini for _baseDN_ under the section heading of _structure_. It should look like this:
