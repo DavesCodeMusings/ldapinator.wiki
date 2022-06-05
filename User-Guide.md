@@ -1,1 +1,1 @@
-# How to use and enjoy ldapinator for your small, home network
+# Using and enjoying ldapinator for your small, home network
