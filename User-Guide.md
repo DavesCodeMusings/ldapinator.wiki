@@ -7,7 +7,7 @@ Simple point your web browser to http://<your.host.name>:3268 or http://<your.ho
 
 > You must configure certificates to enable encrypted communication on port 3269.
 
-## Navigating the directory
+## Navigating the Directory
 When you first visit the ldapinator web interface, you'll see a house icon at the top left, along with the top-level distinguished name of your directory tree near the center.
 
 ![Initial View](https://github.com/DavesCodeMusings/ldapinator/blob/main/docs/images/LDAPinator_Initial_View.jpg)
@@ -24,7 +24,7 @@ Any time you click on something in the directory tree on the left side, addition
 
 For example, clicking on one of the groups under the Groups OU will reveal the group description, its numeric group ID, and a list of members. Clicking on a user reveals attributes associated with the posixUser LDAP class.
 
-### Troubleshooting navigation
+### Troubleshooting Navigation
 If you're not seeing your directory, check the config.ini for _baseDN_ under the section heading of _structure_. It should look like this:
 
 ```
@@ -45,7 +45,22 @@ readWritePassword = P@ssw0rd
 If the directory does not expand, open the developer tools for your browser. The console log may offer error messages.
 
 ## Changing User and Group Attributes
-When you click on a posixAccount leaf object, attributes of the user account will appear on the right side.
+When you click on a posixAccount leaf object, attributes of the user account will appear on the right side. Anything shown in a field with a white background is editable. Simply change the text inside the field and ldapinator will make the corresponding change in your LDAP directory.
 
 ![User Dialog](https://github.com/DavesCodeMusings/ldapinator/blob/main/docs/images/LDAPinator_User_Dialog.jpg)
 
+### Troubleshooting Attribute Changes
+In addition to the credentials for a read-write LDAP account in the _bind_ section of config.ini, there are also parameters in the _api_ section that can prevent updates to the directory. These are shown below.
+
+```
+[api]
+allowAnonymousRead = yes       ; yes or no
+allowAnonymousModify = yes     ; yes or no
+allowUserPasswordChange = yes  ; yes or no
+authorizedUser = update
+authorizedPassword = redacted
+```
+
+> Currently, there is no way for the web client to send the authorizedUser and authorizedPassword needed to make changes with `allowAnonymousMondify = no`. This will be addressed in a future release. For now only a setting of `allowAnonymousMondify = no` will work.
+
+## Changing User Passwords
