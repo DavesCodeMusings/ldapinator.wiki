@@ -49,6 +49,8 @@ When you click on a posixAccount leaf object, attributes of the user account wil
 
 ![User Dialog](https://github.com/DavesCodeMusings/ldapinator/blob/main/docs/images/LDAPinator_User_Dialog.jpg)
 
+_User dialog showing the attributes of a posixUser_
+
 ### Troubleshooting Attribute Changes
 In addition to the credentials for a read-write LDAP account in the _bind_ section of config.ini, there are also parameters in the _api_ section that can prevent updates to the directory. These are shown below.
 
@@ -67,6 +69,8 @@ authorizedPassword = redacted
 In the bottom right corner of the user attribute form, there is a key icon labeled _Reset Password_. Clicking it will reveal a password change dialog. Enter the new password in the two fields presented. Click the check mark to confirm the change or click the X to clear the fields and close the password dialog without making changes.
 
 ![Password Change Dialog](https://github.com/DavesCodeMusings/ldapinator/blob/main/docs/images/LDAPinator_Password_Dialog.jpg)
+
+_Password change dialog_
 
 ### Troubleshooting Password Changes
 Two config.ini file parameters under the _api_ section can affect password changes. The most obvious is `allowUserPasswordChange = yes`, but attribute modifications must be allowed as well with `allowAnonymousModify = yes`.
