@@ -76,3 +76,5 @@ Two config.ini file parameters under the _api_ section can affect password chang
 allowAnonymousModify = yes     ; yes or no
 allowUserPasswordChange = yes  ; yes or no
 ```
+
+> Because web client authentication is still under development, a setup like this means anyone with access to ldapinator can change passwords.
