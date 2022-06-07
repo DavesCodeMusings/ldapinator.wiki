@@ -59,11 +59,10 @@ In addition to the credentials for a read-write LDAP account in the _bind_ secti
 allowAnonymousRead = yes       ; yes or no
 allowAnonymousModify = yes     ; yes or no
 allowUserPasswordChange = yes  ; yes or no
-authorizedUser = update
-authorizedPassword = redacted
+token = S0m3R4nd0mStr!ng
 ```
 
-> Currently, there is no way for the web client to send the authorizedUser and authorizedPassword needed to make changes with `allowAnonymousMondify = no`. This will be addressed in a future release. For now only a setting of `allowAnonymousMondify = no` will work.
+> If you set `allowAnonymousModify = no`, you must provide the API token to make changes. When using the web client, simply click the log in button at the top right. When using the API, set the Authorization header to `Bearer S0m3R4nd0mStr!ng` (or whatever token you have defined in config.ini
 
 ## Changing User Passwords
 In the bottom right corner of the user attribute form, there is a key icon labeled _Reset Password_. Clicking it will reveal a password change dialog. Enter the new password in the two fields presented. Click the check mark to confirm the change or click the X to clear the fields and close the password dialog without making changes.
